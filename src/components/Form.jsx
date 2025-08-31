@@ -24,7 +24,7 @@ export default function Form() {
     <div className="min-h-screen flex items-center justify-center bg-black">
       <form
         onSubmit={handleSubmit(onSubmit)}
-        className="bg-white/10 md:w-lg w-full  flex flex-wrap justify-between px-5 py-5 rounded-md"
+        className="bg-white/20 md:w-lg w-full  flex flex-wrap justify-between px-5 py-5 rounded-md"
       >
         <h2 className="w-full text-white text-center mb-3 font-bold text-xl">Add School</h2> 
         <div>
