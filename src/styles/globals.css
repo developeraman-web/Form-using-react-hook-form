@@ -1,19 +1,30 @@
 @import "tailwindcss";
-html{
+html {
   min-height: 100vh;
 }
 
-input{
+input {
   border: 1px solid black;
-  @apply px-2
-
+  @apply px-2;
 }
 
-label,input{
+label,
+input {
   font-size: 17px;
 }
 
-form div{
+form div {
   min-width: 300px;
   margin: 7px 0px;
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+a {
+  display: block;
+  width: 100%;
 }
